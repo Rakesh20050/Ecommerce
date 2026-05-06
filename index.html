@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rakesh Website</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<input type="checkbox" id="nav-toggle" />
+<header>
+  <div class="header-inner">
+    <label class="hamburger-label" for="nav-toggle" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+  
+    <a href="index.html" class="logo">
+      <span class="logo-text">RAK<span>ESH</span></span>
+    </a>
+
+    <!-- Desktop Nav -->
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#deals">Deals</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+
+    <!-- Header Actions -->
+    <div class="header-actions">
+      <div class="search-bar">
+        <input type="text" placeholder="Search products…" />
+        <button type="button">🔍</button>
+      </div>
+      <a href="register.html" class="cart-btn">🛒Cart</a>
+    </div>
+  </div>
+</header>
+
+<!-- ==================== MOBILE NAV OVERLAY ==================== -->
+<div class="mobile-nav-overlay">
+  <a href="index.html">🏠 Home</a>
+  <a href="#products">📦 Products</a>
+  <a href="#categories">📂 Categories</a>
+  <a href="#deals">🔥 Deals</a>
+  <a href="#about">ℹ️ About</a>
+  <a href="register.html">🛒 Cart</a>
+</div>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <span class="hero-eyebrow">✦ New Season Collection 2025</span>
+      <h1 class="hero-title">
+        Future
+        <span>Tech Lives</span>
+        Here.
+      </h1>
+      <p class="hero-sub">
+        Discover the latest in laptops, smart watches, tablets, TVs, and computers. 
+        Cutting-edge technology, unbeatable prices — delivered to your door.
+      </p>
+      <a href="#products" class="hero-cta">
+        Shop Now →
+      </a>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <strong>12K+</strong>
+          <span>Products</span>
+        </div>
+        <div class="hero-stat">
+          <strong>98%</strong>
+          <span>Satisfaction</span>
+        </div>
+        <div class="hero-stat">
+          <strong>50+</strong>
+          <span>Brands</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="categories">
+  <div class="section">
+    <div class="section-header">
+      <div>
+        <div class="section-label">Browse By</div>
+        <h2 class="section-title">Categories</h2>
+      </div>
+      <a href="#products" class="section-link">View all products →</a>
+    </div>
+    <div class="categories-grid">
+      <a href="#products" class="category-card">
+        <div class="cat-icon">💻</div>
+        <div class="cat-name">Laptops</div>
+      </a>
+      <a href="#products" class="category-card">
+        <div class="cat-icon">⌚</div>
+        <div class="cat-name">Smart Watches</div>
+      </a>
+      <a href="#products" class="category-card">
+        <div class="cat-icon">📱</div>
+        <div class="cat-name">Tablets</div>
+      </a>
+      <a href="#products" class="category-card">
+        <div class="cat-icon">📺</div>
+        <div class="cat-name">Smart TVs</div>
+      </a>
+      <a href="#products" class="category-card">
+        <div class="cat-icon">🖥️</div>
+        <div class="cat-name">Computers</div>
+      </a>
+      <a href="#products" class="category-card">
+        <div class="cat-icon">🎧</div>
+        <div class="cat-name">Audio</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FEATURED BANNER ==================== -->
+<div id="deals">
+  <div class="featured-banner">
+    <div class="featured-content">
+      <span class="hero-eyebrow">🔥 Deal of the Week</span>
+      <h2>ProBook<br/>Ultra X1</h2>
+      <p>Intel Core i9 · 32GB RAM · 1TB SSD · OLED Display · 120Hz. The ultimate powerhouse for creators and professionals.</p>
+      <div class="featured-price-block">
+        <span class="featured-price">₹89,999</span>
+        <span class="featured-price-old">₹1,24,999</span>
+        <span class="featured-save">Save 28%</span>
+      </div>
+      <a href="product.html" class="hero-cta">View Deal →</a>
+    </div>
+    <div class="featured-emoji">💻</div>
+  </div>
+</div>
+
+<section id="products">
+  <div class="section">
+    <div class="section-header">
+      <div>
+        <div class="section-label">Trending Now</div>
+        <h2 class="section-title">Featured Products</h2>
+      </div>
+      <a href="#" class="section-link">See all →</a>
+    </div>
+    <div class="products-grid">
+
+      <!-- LAPTOP 1 -->
+      <div class="product-card">
+        <a href="product.html" class="product-image-link">
+          <div class="product-image-wrap"><img src="laptop.webp" width="250" height="250">
+            <span class="product-badge">HOT</span>
+          </div>
+        </a>
+        <div class="product-info">
+          <div class="product-category-tag">Laptop</div>
+          <div class="product-name">ProBook Ultra X1 — i9 / 32GB / 1TB OLED</div>
+          <div class="product-rating">
+            <span class="stars">★★★★★</span>
+            <span class="rating-count">(284)</span>
+          </div>
+          <div class="product-footer">
+            <div class="product-price">
+              <span class="price-current">₹89,999</span>
+              <span class="price-old">₹1,24,999</span>
+            </div>
+            <a href="register.html" class="add-to-cart-btn">🛒 Add</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SMARTWATCH 1 -->
+      <div class="product-card">
+        <a href="#" class="product-image-link">
+          <div class="product-image-wrap"><img src="watch.webp" width="250" height="250">
+            <span class="product-badge new">NEW</span>
+          </div>
+        </a>
+        <div class="product-info">
+          <div class="product-category-tag">Smart Watch</div>
+          <div class="product-name">ArcWatch Pro S5 — AMOLED · GPS · Health Suite</div>
+          <div class="product-rating">
+            <span class="stars">★★★★★</span>
+            <span class="rating-count">(512)</span>
+          </div>
+          <div class="product-footer">
+            <div class="product-price">
+              <span class="price-current">₹24,999</span>
+              <span class="price-old">₹31,999</span>
+            </div>
+            <a href="register.html" class="add-to-cart-btn">🛒 Add</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TABLET -->
+      <div class="product-card">
+        <a href="#" class="product-image-link">
+          <div class="product-image-wrap"><img src="tablet.webp" width="250" height="250">
+            <span class="product-badge deal">DEAL</span>
+          </div>
+        </a>
+        <div class="product-info">
+          <div class="product-category-tag">Tablet</div>
+          <div class="product-name">SlateX Pro 12" — M3 Chip · 256GB · Liquid Retina</div>
+          <div class="product-rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-count">(178)</span>
+          </div>
+          <div class="product-footer">
+            <div class="product-price">
+              <span class="price-current">₹74,999</span>
+              <span class="price-old">₹89,999</span>
+            </div>
+            <a href="register.html" class="add-to-cart-btn">🛒 Add</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TV -->
+      <div class="product-card">
+        <a href="#" class="product-image-link">
+          <div class="product-image-wrap"><img src="tv.webp" width="250" height="250"></div>
+        </a>
+        <div class="product-info">
+          <div class="product-category-tag">Smart TV</div>
+          <div class="product-name">VisionMax 65" 4K QLED — 120Hz · Dolby Vision</div>
+          <div class="product-rating">
+            <span class="stars">★★★★★</span>
+            <span class="rating-count">(341)</span>
+          </div>
+          <div class="product-footer">
+            <div class="product-price">
+              <span class="price-current">₹1,19,999</span>
+              <span class="price-old">₹1,59,999</span>
+            </div>
+            <a href="register.html" class="add-to-cart-btn">🛒 Add</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- DESKTOP COMPUTER -->
+      <div class="product-card">
+        <a href="#" class="product-image-link">
+          <div class="product-image-wrap"><img src="computer.webp" width="250" height="250">
+            <span class="product-badge new">NEW</span>
+          </div>
+        </a>
+        <div class="product-info">
+          <div class="product-category-tag">Computer</div>
+          <div class="product-name">TowerForce Pro — Ryzen 9 · RTX 4080 · 64GB</div>
+          <div class="product-rating">
+            <span class="stars">★★★★★</span>
+            <span class="rating-count">(96)</span>
+          </div>
+          <div class="product-footer">
+            <div class="product-price">
+              <span class="price-current">₹2,29,999</span>
+              <span class="price-old">₹2,69,999</span>
+            </div>
+            <a href="register.html" class="add-to-cart-btn">🛒 Add</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- LAPTOP 2 -->
+      <div class="product-card">
+        <a href="product.html" class="product-image-link">
+          <div class="product-image-wrap"><img src="laptop2.webp" width="250" height="250"></div>
+        </a>
+        <div class="product-info">
+          <div class="product-category-tag">Laptop</div>
+          <div class="product-name">NovaBlade 14 — Snapdragon X Elite · 16GB · 512GB</div>
+          <div class="product-rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-count">(213)</span>
+          </div>
+          <div class="product-footer">
+            <div class="product-price">
+              <span class="price-current">₹64,999</span>
+              <span class="price-old">₹79,999</span>
+            </div>
+            <a href="register.html" class="add-to-cart-btn">🛒 Add</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SMARTWATCH 2 -->
+      <div class="product-card">
+        <a href="#" class="product-image-link">
+          <div class="product-image-wrap"><img src="watch2.webp" width="250" height="250"></div>
+        </a>
+        <div class="product-info">
+          <div class="product-category-tag">Smart Watch</div>
+          <div class="product-name">ZenBand Ultra 2 — Titanium · Always-On AMOLED</div>
+          <div class="product-rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-count">(144)</span>
+          </div>
+          <div class="product-footer">
+            <div class="product-price">
+              <span class="price-current">₹18,499</span>
+              <span class="price-old">₹22,999</span>
+            </div>
+            <a href="register.html" class="add-to-cart-btn">🛒 Add</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TV 2 -->
+      <div class="product-card">
+        <a href="#" class="product-image-link">
+          <div class="product-image-wrap"><img src="tv2.webp" width="250" height="250">
+            <span class="product-badge deal">DEAL</span>
+          </div>
+        </a>
+        <div class="product-info">
+          <div class="product-category-tag">Smart TV</div>
+          <div class="product-name">UltraView 55" OLED — 4K · 144Hz · Google TV</div>
+          <div class="product-rating">
+            <span class="stars">★★★★★</span>
+            <span class="rating-count">(267)</span>
+          </div>
+          <div class="product-footer">
+            <div class="product-price">
+              <span class="price-current">₹89,999</span>
+              <span class="price-old">₹1,19,999</span>
+            </div>
+            <a href="register.html" class="add-to-cart-btn">🛒 Add</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ==================== NEWSLETTER ==================== -->
+<section class="newsletter-section" id="about">
+  <h2>Stay in the Loop</h2>
+  <p>Get early access to deals, new arrivals, and tech reviews. No spam, ever.</p>
+  <div class="newsletter-form">
+    <input type="email" placeholder="Enter your email address…" />
+    <button type="button">Subscribe →</button>
+  </div>
+</section>
+
+<footer align="center">
+  <h1>Contact US:</h1>
+  <p>rakeshkumar.24cse@gmail.com</p>
+  <p>&copy;Copyright 2026</p>
+</footer>
+
+</body>
+</html>
